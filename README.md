@@ -19,7 +19,7 @@ GitHub 템플릿을 관리하는 저장소입니다.
 | [Commit](./docs/commit.md) | 커밋 메시지 작성 규칙 |
 | [Issue](./docs/issue.md) | 이슈 생성 및 관리 규칙 |
 | [Pull Request](./docs/pull-request.md) | PR 및 코드 리뷰 규칙 |
-| [Project](./docs/project.md) | 프로젝트 관리 규칙 |
+| [Project](./docs/projects.md) | 프로젝트 관리 규칙 |
 
 ## 규칙 변경
 
